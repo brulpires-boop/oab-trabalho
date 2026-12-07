@@ -1,0 +1,27 @@
+{
+  "name": "OAB Trabalho — 2ª Fase 48º Exame",
+  "short_name": "OAB Trabalho",
+  "description": "Plataforma completa de estudos prático-profissionais para a 2ª Fase do 48º Exame da OAB em Direito do Trabalho (Padrão FGV).",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090d1a",
+  "theme_color": "#0f172a",
+  "lang": "pt-BR",
+  "categories": ["education", "books", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
